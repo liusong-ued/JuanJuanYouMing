@@ -39,6 +39,12 @@ https://github.com/user-attachments/assets/46dc4051-ed3a-40c5-9433-62e56176212e
 - 右上角可以修改快捷键。如果 ⌘R 与其他应用冲突，可以改用其他组合。
 - 扩展名也可以编辑。更改扩展名不会转换文件格式。
 
+## 项目源码
+
+[浏览 Swift 源码](Sources/) · [下载 v2.9.12 源码包](https://github.com/liusong-ued/JuanJuanYouMing/releases/download/v2.9.12/JuanJuanYouMing-2.9.12-source.zip) · [构建说明](BUILD.md)
+
+解压后在项目目录运行 `bash build.sh`，生成的应用位于 `build/卷卷有名.app`。
+
 ## 反馈
 
 请发邮件至 liusong.ued@foxmail.com，附上 macOS 版本、应用版本和复现步骤。截图前请遮挡私人文件名。
