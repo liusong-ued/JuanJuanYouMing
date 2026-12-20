@@ -6,7 +6,16 @@
 
 ## 功能演示 · 34 秒
 
-https://github.com/user-attachments/assets/46dc4051-ed3a-40c5-9433-62e56176212e
+<table>
+<tr>
+<td width="50%" align="center"><img src="https://github.com/user-attachments/assets/6c9b8b1f-ff2e-4e7a-92ff-c3cfbeac6c24" alt="文件还在逐个改名？Mac 批量重命名，一秒搞定" width="100%"></td>
+<td width="50%" align="center">
+
+https://github.com/user-attachments/assets/b92527bf-6b86-4870-9bbc-333e4ba3ba16
+
+</td>
+</tr>
+</table>
 
 ## 功能一览
 
